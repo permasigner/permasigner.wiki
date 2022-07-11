@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="#">
+  <a href="#" target="_blank">
     <img src="https://img.shields.io/badge/made%20with-love-E760A4.svg" alt="Made with love">
   </a>
 </p>
