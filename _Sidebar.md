@@ -1,10 +1,4 @@
 <p align="center">
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/made%20with-love-E760A4.svg" alt="Made with love">
-  </a>
-</p>
-
-<p align="center">
   <a href="https://github.com/itsnebulalol/permasigner/blob/main/LICENSE" target="_blank">
     <img src="https://img.shields.io/github/license/itsnebulalol/permasigner.svg" alt="License">
   </a>
@@ -13,6 +7,9 @@
 <p align="center">
   <a href="https://github.com/itsnebulalol/permasigner/graphs/contributors" target="_blank">
     <img src="https://img.shields.io/github/contributors/itsnebulalol/permasigner.svg" alt="Contributors">
+  </a>
+  <a href="#" target="_blank">
+    <img src="https://img.shields.io/badge/made%20with-love-E760A4.svg" alt="Made with love">
   </a>
 </p>
 
