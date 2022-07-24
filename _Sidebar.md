@@ -24,6 +24,7 @@
 ## [[Home]] ##
 
 ## Usage Guides ##
+- [[Run Online]]
 - [[Run on iOS]]
 - [[Run on macOS]]
 - [[Run on Linux]]
