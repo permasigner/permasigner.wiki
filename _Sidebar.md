@@ -29,6 +29,7 @@
 - [[Run on iOS]]
 - [[Run on macOS]]
 - [[Run on Linux]]
+- [[Run on Windows]]
 
 ## Information ##
 - [[Known Working Apps]]
