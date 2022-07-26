@@ -1,4 +1,4 @@
-**NOTE**: This method is in progress and may break at any time. Give it a try, it'll probably work!
+**NOTE**: This method is in progress. Give it a try, it'll probably work! If you run into any issues, please open a GitHub issue and specify you're using the action.
 
 1. Click fork on the top right, then click create fork
     - A GitHub account is required, it's free!
