@@ -1,4 +1,4 @@
-**NOTE**: This method is in progress. Give it a try, it'll probably work! If you run into any issues, please open a GitHub issue and specify you're using the action.
+**NOTE**: This method is in progress. Give it a try, it'll probably work! If you run into any issues, please open a GitHub issue and specify you're using the action. This will work on the device as well, no need for a PC.
 
 1. Click fork on the top right, then click create fork
     - A GitHub account is required, it's free!
@@ -29,5 +29,5 @@
 <br>
 
 7. Download the artifact, unzip it, and send the deb file to your iDevice!
-    - Airdropping the file is probably the easiest, but you can use something like Dropbox or Mega. Advanced users can use openssh-sftp-server from Procursus.
+    - Airdropping the file is probably the easiest, but you can use something like Dropbox or Mega. Advanced users can use openssh-sftp-server from Procursus. If you're running this on the device, just unzip it and install it!
 > <img width="600" alt="image" src="https://user-images.githubusercontent.com/18669106/180668328-12083245-2ef8-43e1-8622-42acbe6dc33c.png">
