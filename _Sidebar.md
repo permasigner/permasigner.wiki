@@ -25,6 +25,7 @@
 
 ## Usage Guides ##
 - [[Run Online]]
+- [[Run in Docker]]
 - [[Run on iOS]]
 - [[Run on macOS]]
 - [[Run on Linux]]
