@@ -33,3 +33,4 @@
 
 ## Information ##
 - [[Known Working Apps]]
+- [[Optional Flags]]
