@@ -10,3 +10,4 @@ Welcome to the Permasigner wiki!
 
 # Information
 - [[Known Working Apps]]
+- [[Optional Flags]]
