@@ -13,9 +13,9 @@
 1. Install NewTerm 2 from [Chariz](https://repo.chariz.com) using your favorite package manager
 2. Clone this repository with `git clone https://github.com/itsnebulalol/permasigner && cd permasigner`
     - If this fails, install git with `sudo apt install git`.
-3. Install all requirements with `pip3 install -r requirements.txt`
+3. Install all requirements with `pip3 install poetry && poetry install`
     - If this fails, install python3 with `sudo apt install python3`.
-4. [OPTIONAL] If you have extra entitlements, add them in `app.entitlements`
+4. [OPTIONAL] If you have extra entitlements, add them in `data/entitlements.plist`
     - If not sure, keep it how it is.
 5. Run the script with `python3 main.py`
     - If you get an error that curl isn't found, install it with `sudo apt install curl`.
