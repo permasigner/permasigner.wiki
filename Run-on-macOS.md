@@ -3,7 +3,7 @@
 2. Clone this repository with `git clone https://github.com/itsnebulalol/permasigner && cd permasigner`
     - If this fails, install git with Xcode dev tools on macOS.
 3. Install dpkg using [brew](https://brew.sh) with `brew install dpkg`
-4. Install all requirements with `pip install poetry && poetry install` or `pip3 install poetry && poetry install`
+4. Install all requirements with `pip install poetry && poetry install -E scp` or `pip3 install poetry && poetry install -E scp`
     - If this fails, install python3 using brew with `brew install python3`.
 5. [OPTIONAL] If you have extra entitlements, add them in `data/entitlements.xml`
     - If not sure, keep it how it is.
