@@ -1,7 +1,7 @@
 1. Open a terminal using Ctrl + Shift + T on most Linux distros
 2. Clone this repository with `git clone https://github.com/itsnebulalol/permasigner && cd permasigner`
     - If this fails, install git with your package manager of choice; ex. `sudo apt install git`.
-3. Install all requirements with `pip install poetry && poetry install` or `pip3 install poetry && poetry install`
+3. Install all requirements with `pip install poetry && poetry install -E scp` or `pip3 install poetry && poetry install -E scp`
     - If this fails, install python3 with your package manager of choice; ex. `sudo apt install python3`.
 4. [OPTIONAL] If you have extra entitlements, add them in `data/entitlements.xml`
     - If not sure, keep it how it is.
