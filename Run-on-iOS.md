@@ -17,7 +17,7 @@
     - If this fails, install python3 with `sudo apt install python3`.
 4. [OPTIONAL] If you have extra entitlements, add them in `data/entitlements.plist`
     - If not sure, keep it how it is.
-5. Run the script with `python3 main.py`
+5. Run the script with `poetry run python3 main.py`
     - If you get an error that curl isn't found, install it with `sudo apt install curl`.
 6. Install the newly created deb file 
     - You can use something like Filza to find it, it's in /var/mobile/permasigner/output.
